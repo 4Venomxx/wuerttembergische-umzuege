@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Württembergische Umzüge – Umzüge & Entrümpelung in der Region Stuttgart</title>
+    <meta name="description" content="Württembergische Umzüge – Ihr Partner für Privatumzüge, Firmenumzüge, Entrümpelung und Entsorgung. Kostenlose Besichtigung & Angebot innerhalb 24h.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --blue-900: #0c2340;
+            --blue-800: #133a5e;
+            --blue-700: #1a507c;
+            --blue-600: #1e6aaa;
+            --blue-500: #2980b9;
+            --blue-400: #4a9fd4;
+            --blue-300: #7dbce6;
+            --blue-200: #b3d9f2;
+            --blue-100: #deeef8;
+            --blue-50: #f0f7fc;
+            --accent: #f0a830;
+            --accent-dark: #d4922a;
+            --white: #ffffff;
+            --gray-50: #f8f9fa;
+            --gray-100: #f1f3f5;
+            --gray-200: #e9ecef;
+            --gray-300: #dee2e6;
+            --gray-400: #adb5bd;
+            --gray-500: #6c757d;
+            --gray-600: #495057;
+            --gray-700: #343a40;
+            --gray-800: #212529;
+            --shadow-sm: 0 1px 3px rgba(12,35,64,0.08);
+            --shadow-md: 0 4px 16px rgba(12,35,64,0.10);
+            --shadow-lg: 0 8px 32px rgba(12,35,64,0.12);
+            --shadow-xl: 0 16px 48px rgba(12,35,64,0.16);
+            --radius: 12px;
+            --radius-lg: 20px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: var(--gray-700);
+            background: var(--white);
+            line-height: 1.65;
+            overflow-x: hidden;
+        }
+
+        /* ─── NAVIGATION ─── */
+        .nav {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+            background: rgba(255,255,255,0.92);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(12,35,64,0.06);
+            transition: box-shadow 0.3s;
+        }
+        .nav.scrolled { box-shadow: var(--shadow-md); }
+        .nav-inner {
+            max-width: 1200px; margin: 0 auto;
+            padding: 0 24px;
+            display: flex; align-items: center; justify-content: space-between;
+            height: 72px;
+        }
+        .nav-logo {
+            display: flex; align-items: center; gap: 12px;
+            text-decoration: none; color: var(--blue-900);
+        }
+        .nav-logo-icon {
+            width: 42px; height: 42px;
+            background: var(--blue-900);
+            border-radius: 10px;
+            display: flex; align-items: center; justify-content: center;
+            color: var(--white);
+            font-size: 18px; font-weight: 800;
+        }
+        .nav-logo-text {
+            font-weight: 800; font-size: 17px;
+            letter-spacing: -0.3px;
+        }
+        .nav-links { display: flex; gap: 32px; align-items: center; }
+        .nav-links a {
+            text-decoration: none; color: var(--gray-600);
+            font-weight: 500; font-size: 14.5px;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--blue-600); }
+        .nav-cta {
+            background: var(--blue-900) !important; color: var(--white) !important;
+            padding: 10px 22px !important; border-radius: 50px !important;
+            font-weight: 600 !important; font-size: 14px !important;
+            transition: background 0.2s, transform 0.2s !important;
+        }
+        .nav-cta:hover { background: var(--blue-700) !important; transform: translateY(-1px); }
+
+        .nav-mobile-toggle {
+            display: none; background: none; border: none; cursor: pointer;
+            width: 36px; height: 36px; position: relative;
+        }
+        .nav-mobile-toggle span {
+            display: block; width: 22px; height: 2px;
+            background: var(--blue-900); position: absolute; left: 7px;
+            transition: 0.3s;
+        }
+        .nav-mobile-toggle span:nth-child(1) { top: 10px; }
+        .nav-mobile-toggle span:nth-child(2) { top: 17px; }
+        .nav-mobile-toggle span:nth-child(3) { top: 24px; }
+
+        /* ─── HERO ─── */
+        .hero {
+            padding: 160px 24px 100px;
+            background: linear-gradient(165deg, var(--blue-900) 0%, var(--blue-700) 50%, var(--blue-500) 100%);
+            position: relative; overflow: hidden;
+        }
+        .hero::before {
+            content: ''; position: absolute; inset: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        .hero::after {
+            content: ''; position: absolute; bottom: -2px; left: 0; right: 0;
+            height: 80px;
+            background: var(--white);
+            clip-path: ellipse(55% 100% at 50% 100%);
+        }
+        .hero-inner {
+            max-width: 1200px; margin: 0 auto;
+            display: grid; grid-template-columns: 1fr 1fr; gap: 60px;
+            align-items: center; position: relative; z-index: 1;
+        }
+        .hero-badge {
+            display: inline-flex; align-items: center; gap: 8px;
+            background: rgba(255,255,255,0.12);
+            border: 1px solid rgba(255,255,255,0.18);
+            border-radius: 50px; padding: 6px 16px 6px 8px;
+            color: var(--blue-200); font-size: 13px; font-weight: 600;
+            margin-bottom: 24px;
+            animation: fadeInUp 0.6s ease-out;
+        }
+        .hero-badge-dot {
+            width: 8px; height: 8px; border-radius: 50%;
+            background: #4ade80;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+        .hero h1 {
+            font-family: 'DM Serif Display', serif;
+            font-size: clamp(36px, 5vw, 56px);
+            color: var(--white);
+            line-height: 1.15;
+            margin-bottom: 20px;
+            animation: fadeInUp 0.6s ease-out 0.1s both;
+        }
+        .hero h1 span { color: var(--accent); }
+        .hero-sub {
+            font-size: 17px; color: var(--blue-200);
+            line-height: 1.7; margin-bottom: 36px;
+            max-width: 480px;
+            animation: fadeInUp 0.6s ease-out 0.2s both;
+        }
+        .hero-actions {
+            display: flex; gap: 14px; flex-wrap: wrap;
+            animation: fadeInUp 0.6s ease-out 0.3s both;
+        }
+        .btn {
+            display: inline-flex; align-items: center; gap: 8px;
+            padding: 14px 30px; border-radius: 50px;
+            font-weight: 700; font-size: 15px;
+            text-decoration: none; border: none; cursor: pointer;
+            transition: all 0.25s;
+            font-family: inherit;
+        }
+        .btn-primary {
+            background: var(--accent); color: var(--blue-900);
+        }
+        .btn-primary:hover { background: var(--accent-dark); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(240,168,48,0.3); }
+        .btn-secondary {
+            background: rgba(255,255,255,0.12); color: var(--white);
+            border: 1.5px solid rgba(255,255,255,0.25);
+        }
+        .btn-secondary:hover { background: rgba(255,255,255,0.2); transform: translateY(-2px); }
+
+        .hero-card {
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: var(--radius-lg);
+            padding: 40px; position: relative;
+            animation: fadeInUp 0.6s ease-out 0.4s both;
+        }
+        .hero-card-title {
+            color: var(--white); font-weight: 700; font-size: 18px;
+            margin-bottom: 28px;
+        }
+        .hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .hero-stat {
+            text-align: center; padding: 20px;
+            background: rgba(255,255,255,0.06); border-radius: var(--radius);
+        }
+        .hero-stat-num {
+            font-family: 'DM Serif Display', serif;
+            font-size: 32px; color: var(--accent); display: block;
+        }
+        .hero-stat-label { font-size: 13px; color: var(--blue-300); margin-top: 4px; }
+
+        .hero-trust {
+            margin-top: 28px; padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            display: flex; align-items: center; gap: 12px;
+        }
+        .hero-trust-stars { color: var(--accent); font-size: 18px; }
+        .hero-trust-text { color: var(--blue-200); font-size: 13.5px; }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(24px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ─── FEATURES BAR ─── */
+        .features-bar {
+            padding: 0 24px; margin-top: -30px; position: relative; z-index: 2;
+        }
+        .features-bar-inner {
+            max-width: 1000px; margin: 0 auto;
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-xl);
+            display: grid; grid-template-columns: repeat(3, 1fr);
+            overflow: hidden;
+        }
+        .feature-item {
+            padding: 32px 28px;
+            display: flex; align-items: flex-start; gap: 16px;
+            border-right: 1px solid var(--gray-200);
+        }
+        .feature-item:last-child { border-right: none; }
+        .feature-icon {
+            width: 48px; height: 48px; flex-shrink: 0;
+            background: var(--blue-50); border-radius: 12px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 22px;
+        }
+        .feature-item h3 { font-size: 15px; font-weight: 700; color: var(--blue-900); margin-bottom: 4px; }
+        .feature-item p { font-size: 13.5px; color: var(--gray-500); line-height: 1.5; }
+
+        /* ─── SECTIONS COMMON ─── */
+        .section { padding: 100px 24px; }
+        .section-header { text-align: center; max-width: 600px; margin: 0 auto 60px; }
+        .section-label {
+            display: inline-block;
+            font-size: 12.5px; font-weight: 700; text-transform: uppercase;
+            letter-spacing: 2px; color: var(--blue-500);
+            margin-bottom: 12px;
+        }
+        .section-header h2 {
+            font-family: 'DM Serif Display', serif;
+            font-size: clamp(28px, 4vw, 40px);
+            color: var(--blue-900); line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        .section-header p { font-size: 16px; color: var(--gray-500); }
+
+        /* ─── LEISTUNGEN ─── */
+        .services { background: var(--gray-50); }
+        .services-grid {
+            max-width: 1200px; margin: 0 auto;
+            display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;
+        }
+        .service-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            padding: 36px 28px;
+            border: 1px solid var(--gray-200);
+            transition: all 0.3s;
+            position: relative; overflow: hidden;
+        }
+        .service-card::before {
+            content: ''; position: absolute; top: 0; left: 0; right: 0;
+            height: 4px; background: var(--blue-500);
+            transform: scaleX(0); transform-origin: left;
+            transition: transform 0.3s;
+        }
+        .service-card:hover::before { transform: scaleX(1); }
+        .service-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: transparent; }
+        .service-icon {
+            width: 56px; height: 56px;
+            background: linear-gradient(135deg, var(--blue-100), var(--blue-50));
+            border-radius: 14px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 26px; margin-bottom: 20px;
+        }
+        .service-card h3 { font-size: 18px; font-weight: 700; color: var(--blue-900); margin-bottom: 10px; }
+        .service-card p { font-size: 14px; color: var(--gray-500); line-height: 1.6; }
+
+        /* ─── ÜBER UNS ─── */
+        .about-grid {
+            max-width: 1200px; margin: 0 auto;
+            display: grid; grid-template-columns: 1fr 1fr; gap: 80px;
+            align-items: center;
+        }
+        .about-image {
+            background: linear-gradient(135deg, var(--blue-100), var(--blue-200));
+            border-radius: var(--radius-lg);
+            height: 420px; position: relative; overflow: hidden;
+        }
+        .about-image-inner {
+            position: absolute; inset: 0;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 120px; opacity: 0.3;
+        }
+        .about-image-badge {
+            position: absolute; bottom: 24px; left: 24px;
+            background: var(--blue-900); color: var(--white);
+            padding: 14px 24px; border-radius: var(--radius);
+            font-weight: 700; font-size: 14px;
+        }
+        .about-content h2 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 36px; color: var(--blue-900);
+            line-height: 1.2; margin-bottom: 20px;
+        }
+        .about-content > p { color: var(--gray-500); font-size: 15.5px; margin-bottom: 28px; line-height: 1.7; }
+        .about-checks { display: flex; flex-direction: column; gap: 14px; margin-bottom: 32px; }
+        .about-check {
+            display: flex; align-items: center; gap: 12px;
+            font-weight: 600; font-size: 15px; color: var(--gray-700);
+        }
+        .about-check-icon {
+            width: 28px; height: 28px; border-radius: 50%;
+            background: var(--blue-50); color: var(--blue-600);
+            display: flex; align-items: center; justify-content: center;
+            font-size: 14px; flex-shrink: 0;
+        }
+
+        /* ─── PREISE ─── */
+        .pricing { background: var(--gray-50); }
+        .pricing-grid {
+            max-width: 1000px; margin: 0 auto;
+            display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+        }
+        .pricing-card {
+            background: var(--white); border-radius: var(--radius-lg);
+            padding: 36px 28px; text-align: center;
+            border: 2px solid var(--gray-200);
+            transition: all 0.3s;
+        }
+        .pricing-card.featured {
+            border-color: var(--blue-500);
+            background: var(--blue-900); color: var(--white);
+            transform: scale(1.04);
+            box-shadow: var(--shadow-xl);
+        }
+        .pricing-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+        .pricing-card.featured:hover { transform: scale(1.04) translateY(-4px); }
+        .pricing-badge {
+            display: inline-block; background: var(--accent);
+            color: var(--blue-900); font-size: 12px; font-weight: 700;
+            padding: 4px 14px; border-radius: 50px; margin-bottom: 16px;
+            text-transform: uppercase; letter-spacing: 1px;
+        }
+        .pricing-card h3 { font-size: 20px; font-weight: 700; margin-bottom: 8px; }
+        .pricing-card.featured h3 { color: var(--white); }
+        .pricing-card .price-label {
+            font-size: 14px; color: var(--gray-400); margin-bottom: 24px;
+        }
+        .pricing-card.featured .price-label { color: var(--blue-300); }
+        .pricing-features { list-style: none; text-align: left; margin-bottom: 28px; }
+        .pricing-features li {
+            padding: 10px 0; border-bottom: 1px solid var(--gray-100);
+            font-size: 14px; display: flex; align-items: center; gap: 10px;
+        }
+        .pricing-card.featured .pricing-features li { border-color: rgba(255,255,255,0.1); color: var(--blue-200); }
+        .pricing-features li::before { content: '✓'; color: var(--blue-500); font-weight: 700; }
+        .pricing-card.featured .pricing-features li::before { color: var(--accent); }
+        .btn-pricing {
+            width: 100%; text-align: center; justify-content: center;
+            background: var(--blue-50); color: var(--blue-700);
+        }
+        .btn-pricing:hover { background: var(--blue-100); }
+        .pricing-card.featured .btn-pricing {
+            background: var(--accent); color: var(--blue-900);
+        }
+        .pricing-card.featured .btn-pricing:hover { background: var(--accent-dark); }
+
+        /* ─── BEWERTUNGEN ─── */
+        .reviews-grid {
+            max-width: 1200px; margin: 0 auto;
+            display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+        }
+        .review-card {
+            background: var(--white); border-radius: var(--radius-lg);
+            padding: 32px; border: 1px solid var(--gray-200);
+            transition: all 0.3s;
+        }
+        .review-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+        .review-stars { color: var(--accent); font-size: 16px; margin-bottom: 16px; }
+        .review-text { font-size: 14.5px; color: var(--gray-600); line-height: 1.7; margin-bottom: 20px; font-style: italic; }
+        .review-author { display: flex; align-items: center; gap: 12px; }
+        .review-avatar {
+            width: 44px; height: 44px; border-radius: 50%;
+            background: var(--blue-100); display: flex; align-items: center; justify-content: center;
+            font-weight: 700; color: var(--blue-700); font-size: 16px;
+        }
+        .review-name { font-weight: 700; font-size: 14px; color: var(--blue-900); }
+        .review-meta { font-size: 12.5px; color: var(--gray-400); }
+
+        /* ─── KONTAKT ─── */
+        .contact { background: var(--gray-50); }
+        .contact-grid {
+            max-width: 1200px; margin: 0 auto;
+            display: grid; grid-template-columns: 1fr 1fr; gap: 60px;
+        }
+        .contact-info h3 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 28px; color: var(--blue-900); margin-bottom: 16px;
+        }
+        .contact-info > p { color: var(--gray-500); margin-bottom: 32px; line-height: 1.7; }
+        .contact-detail {
+            display: flex; align-items: flex-start; gap: 16px;
+            margin-bottom: 24px;
+        }
+        .contact-detail-icon {
+            width: 44px; height: 44px; flex-shrink: 0;
+            background: var(--blue-50); border-radius: 12px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 18px;
+        }
+        .contact-detail h4 { font-size: 14px; font-weight: 700; color: var(--blue-900); margin-bottom: 2px; }
+        .contact-detail p { font-size: 14px; color: var(--gray-500); }
+        .contact-detail a { color: var(--blue-600); text-decoration: none; }
+        .contact-detail a:hover { text-decoration: underline; }
+
+        .contact-form {
+            background: var(--white); border-radius: var(--radius-lg);
+            padding: 40px; box-shadow: var(--shadow-md);
+        }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+        .form-group { margin-bottom: 16px; }
+        .form-group label {
+            display: block; font-size: 13.5px; font-weight: 600;
+            color: var(--gray-700); margin-bottom: 6px;
+        }
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%; padding: 12px 16px; border: 1.5px solid var(--gray-200);
+            border-radius: var(--radius); font-family: inherit; font-size: 14.5px;
+            color: var(--gray-700); transition: border-color 0.2s;
+            background: var(--white);
+        }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+            outline: none; border-color: var(--blue-500);
+            box-shadow: 0 0 0 3px rgba(41,128,185,0.1);
+        }
+        .form-group textarea { resize: vertical; min-height: 120px; }
+        .btn-submit {
+            width: 100%; background: var(--blue-900); color: var(--white);
+            justify-content: center; font-size: 15.5px;
+        }
+        .btn-submit:hover { background: var(--blue-700); transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+
+        /* ─── CTA BANNER ─── */
+        .cta-banner {
+            padding: 80px 24px;
+            background: linear-gradient(135deg, var(--blue-900), var(--blue-700));
+            text-align: center; position: relative; overflow: hidden;
+        }
+        .cta-banner::before {
+            content: ''; position: absolute; inset: 0;
+            background: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M20 20h20v20H20z'/%3E%3C/g%3E%3C/svg%3E");
+        }
+        .cta-banner-inner { position: relative; z-index: 1; max-width: 600px; margin: 0 auto; }
+        .cta-banner h2 {
+            font-family: 'DM Serif Display', serif;
+            font-size: clamp(28px, 4vw, 38px);
+            color: var(--white); margin-bottom: 16px;
+        }
+        .cta-banner p { color: var(--blue-200); font-size: 16px; margin-bottom: 32px; }
+        .cta-banner .btn-primary { font-size: 16px; padding: 16px 36px; }
+
+        /* ─── FOOTER ─── */
+        .footer {
+            background: var(--blue-900); color: var(--blue-300);
+            padding: 60px 24px 32px;
+        }
+        .footer-inner {
+            max-width: 1200px; margin: 0 auto;
+            display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px;
+        }
+        .footer-brand p { font-size: 14px; line-height: 1.7; margin-top: 16px; max-width: 300px; }
+        .footer h4 { color: var(--white); font-size: 14px; font-weight: 700; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 1px; }
+        .footer ul { list-style: none; }
+        .footer ul li { margin-bottom: 10px; }
+        .footer ul a { color: var(--blue-300); text-decoration: none; font-size: 14px; transition: color 0.2s; }
+        .footer ul a:hover { color: var(--white); }
+        .footer-social { display: flex; gap: 12px; margin-top: 8px; }
+        .footer-social a {
+            width: 40px; height: 40px; border-radius: 10px;
+            background: rgba(255,255,255,0.08); display: flex;
+            align-items: center; justify-content: center;
+            color: var(--blue-300); text-decoration: none;
+            font-size: 16px; transition: all 0.2s;
+        }
+        .footer-social a:hover { background: var(--blue-600); color: var(--white); }
+        .footer-bottom {
+            max-width: 1200px; margin: 40px auto 0;
+            padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.08);
+            display: flex; justify-content: space-between; align-items: center;
+            font-size: 13px;
+        }
+        .footer-bottom a { color: var(--blue-400); text-decoration: none; }
+
+        /* ─── RESPONSIVE ─── */
+        @media (max-width: 960px) {
+            .nav-links { display: none; }
+            .nav-mobile-toggle { display: block; }
+            .hero-inner { grid-template-columns: 1fr; text-align: center; }
+            .hero-sub { margin: 0 auto 36px; }
+            .hero-actions { justify-content: center; }
+            .hero-card { max-width: 480px; margin: 40px auto 0; }
+            .features-bar-inner { grid-template-columns: 1fr; }
+            .feature-item { border-right: none; border-bottom: 1px solid var(--gray-200); }
+            .feature-item:last-child { border-bottom: none; }
+            .services-grid { grid-template-columns: repeat(2, 1fr); }
+            .about-grid { grid-template-columns: 1fr; gap: 40px; }
+            .about-image { height: 280px; }
+            .pricing-grid { grid-template-columns: 1fr; max-width: 400px; }
+            .pricing-card.featured { transform: none; }
+            .pricing-card.featured:hover { transform: translateY(-4px); }
+            .reviews-grid { grid-template-columns: 1fr; max-width: 500px; margin: 0 auto; }
+            .contact-grid { grid-template-columns: 1fr; }
+            .footer-inner { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 600px) {
+            .services-grid { grid-template-columns: 1fr; }
+            .form-row { grid-template-columns: 1fr; }
+            .hero { padding: 140px 24px 80px; }
+            .footer-inner { grid-template-columns: 1fr; }
+            .footer-bottom { flex-direction: column; gap: 8px; text-align: center; }
+        }
+
+        /* ─── SCROLL ANIMATIONS ─── */
+        .reveal {
+            opacity: 0; transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav class="nav" id="nav">
+    <div class="nav-inner">
+        <a href="#" class="nav-logo">
+            <div class="nav-logo-icon">WÜ</div>
+            <span class="nav-logo-text">Württembergische Umzüge</span>
+        </a>
+        <div class="nav-links">
+            <a href="#leistungen">Leistungen</a>
+            <a href="#ueber-uns">Über uns</a>
+            <a href="#preise">Preise</a>
+            <a href="#bewertungen">Bewertungen</a>
+            <a href="#kontakt" class="nav-cta">Jetzt Anfragen</a>
+        </div>
+        <button class="nav-mobile-toggle" id="mobileToggle" aria-label="Menü öffnen">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-inner">
+        <div>
+            <div class="hero-badge">
+                <span class="hero-badge-dot"></span>
+                Angebot innerhalb von 24 Stunden
+            </div>
+            <h1>Ihr zuverlässiger Partner für <span>Umzüge & Entrümpelung</span></h1>
+            <p class="hero-sub">
+                Württembergische Umzüge – Wir machen Ihren Umzug stressfrei. 
+                Von der kostenlosen Besichtigung bis zum letzten Karton. Professionell, fair und termingerecht.
+            </p>
+            <div class="hero-actions">
+                <a href="#kontakt" class="btn btn-primary">
+                    ✦ Kostenlos anfragen
+                </a>
+                <a href="tel:01794466983" class="btn btn-secondary">
+                    📞 0179 4466983
+                </a>
+            </div>
+        </div>
+        <div class="hero-card">
+            <div class="hero-card-title">Warum Württembergische Umzüge?</div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="hero-stat-num">24h</span>
+                    <div class="hero-stat-label">Angebot erhalten</div>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-num">100%</span>
+                    <div class="hero-stat-label">Festpreisgarantie</div>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-num">0€</span>
+                    <div class="hero-stat-label">Besichtigung</div>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-num">★ 5.0</span>
+                    <div class="hero-stat-label">Kundenbewertung</div>
+                </div>
+            </div>
+            <div class="hero-trust">
+                <span class="hero-trust-stars">★★★★★</span>
+                <span class="hero-trust-text">Bestbewertet in der Region</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURES BAR -->
+<div class="features-bar">
+    <div class="features-bar-inner">
+        <div class="feature-item">
+            <div class="feature-icon">⚡</div>
+            <div>
+                <h3>Angebot in 24 Stunden</h3>
+                <p>Schnelle und verbindliche Preisauskunft nach Anfrage oder Besichtigung.</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">🏠</div>
+            <div>
+                <h3>Kostenlose Besichtigung</h3>
+                <p>Wir kommen vorbei und beraten Sie persönlich – unverbindlich und gratis.</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">💻</div>
+            <div>
+                <h3>Online Vorab-Kalkulation</h3>
+                <p>Erhalten Sie eine ungefähre Preiseinschätzung bequem von zu Hause aus.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- LEISTUNGEN -->
+<section class="section services" id="leistungen">
+    <div class="section-header reveal">
+        <span class="section-label">Unsere Leistungen</span>
+        <h2>Alles aus einer Hand – von Umzug bis Entrümpelung</h2>
+        <p>Ob privat oder gewerblich – wir bieten Ihnen einen Rundum-Service, auf den Sie sich verlassen können.</p>
+    </div>
+    <div class="services-grid">
+        <div class="service-card reveal">
+            <div class="service-icon">🏡</div>
+            <h3>Privatumzüge</h3>
+            <p>Vom Singlehaushalt bis zum Einfamilienhaus – wir packen an, transportieren sicher und stellen alles auf. Stressfrei umziehen war nie einfacher.</p>
+        </div>
+        <div class="service-card reveal">
+            <div class="service-icon">🏢</div>
+            <h3>Firmenumzüge</h3>
+            <p>Minimale Ausfallzeit, maximale Effizienz. Wir planen und realisieren Ihren Büro- oder Gewerbeumzug professionell und termingerecht.</p>
+        </div>
+        <div class="service-card reveal">
+            <div class="service-icon">🧹</div>
+            <h3>Entrümpelung & Haushaltsauflösung</h3>
+            <p>Komplett-Entrümpelung von Wohnungen, Häusern, Kellern und Dachböden. Fachgerechte Entsorgung inklusive.</p>
+        </div>
+        <div class="service-card reveal">
+            <div class="service-icon">♻️</div>
+            <h3>Sperrmüll & Entsorgung</h3>
+            <p>Wir holen Sperrmüll, Altmöbel und Elektrogeräte ab und entsorgen alles umweltgerecht und vorschriftsmäßig.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ÜBER UNS -->
+<section class="section" id="ueber-uns">
+    <div class="about-grid">
+        <div class="about-image reveal">
+            <div class="about-image-inner">🚛</div>
+            <div class="about-image-badge">📍 Region Stuttgart & Umgebung</div>
+        </div>
+        <div class="about-content reveal">
+            <span class="section-label">Über uns</span>
+            <h2>Persönlich. Zuverlässig. Fair.</h2>
+            <p>
+                Mein Name ist Yasar Akman und mit Württembergische Umzüge biete ich Ihnen einen persönlichen und 
+                zuverlässigen Service rund um Umzüge und Entrümpelung in der Region Stuttgart und ganz Baden-Württemberg. 
+                Bei uns sind Sie keine Nummer – wir nehmen uns Zeit für Ihre Anliegen und finden gemeinsam die beste Lösung.
+            </p>
+            <div class="about-checks">
+                <div class="about-check">
+                    <span class="about-check-icon">✓</span>
+                    Kostenlose und unverbindliche Besichtigung
+                </div>
+                <div class="about-check">
+                    <span class="about-check-icon">✓</span>
+                    Verbindliches Angebot innerhalb von 24 Stunden
+                </div>
+                <div class="about-check">
+                    <span class="about-check-icon">✓</span>
+                    Online Vorab-Kalkulation zur Orientierung
+                </div>
+                <div class="about-check">
+                    <span class="about-check-icon">✓</span>
+                    Faire und transparente Preise
+                </div>
+                <div class="about-check">
+                    <span class="about-check-icon">✓</span>
+                    Fachgerechte und umweltfreundliche Entsorgung
+                </div>
+            </div>
+            <a href="#kontakt" class="btn btn-primary">Jetzt Kontakt aufnehmen</a>
+        </div>
+    </div>
+</section>
+
+<!-- PREISE -->
+<section class="section pricing" id="preise">
+    <div class="section-header reveal">
+        <span class="section-label">Preise & Angebote</span>
+        <h2>Transparent und fair – so geht Umzug</h2>
+        <p>Keine versteckten Kosten. Wählen Sie den passenden Service und erhalten Sie Ihr individuelles Angebot.</p>
+    </div>
+    <div class="pricing-grid">
+        <div class="pricing-card reveal">
+            <h3>Online Kalkulation</h3>
+            <p class="price-label">Schnell & unverbindlich</p>
+            <ul class="pricing-features">
+                <li>Ungefähre Preiseinschätzung</li>
+                <li>Bequem von zu Hause</li>
+                <li>Antwort per E-Mail</li>
+                <li>Keine Verpflichtung</li>
+            </ul>
+            <a href="#kontakt" class="btn btn-pricing">Anfrage senden</a>
+        </div>
+        <div class="pricing-card featured reveal">
+            <span class="pricing-badge">Empfohlen</span>
+            <h3>Vor-Ort Besichtigung</h3>
+            <p class="price-label">Kostenlos & persönlich</p>
+            <ul class="pricing-features">
+                <li>Persönliche Beratung vor Ort</li>
+                <li>Exakter Festpreis</li>
+                <li>Angebot innerhalb 24h</li>
+                <li>100% unverbindlich</li>
+            </ul>
+            <a href="#kontakt" class="btn btn-pricing">Termin vereinbaren</a>
+        </div>
+        <div class="pricing-card reveal">
+            <h3>Komplett-Paket</h3>
+            <p class="price-label">Rundum sorglos</p>
+            <ul class="pricing-features">
+                <li>Ein- & Auspacken inklusive</li>
+                <li>Möbelmontage & -demontage</li>
+                <li>Verpackungsmaterial gestellt</li>
+                <li>Endreinigung optional</li>
+            </ul>
+            <a href="#kontakt" class="btn btn-pricing">Angebot einholen</a>
+        </div>
+    </div>
+</section>
+
+<!-- BEWERTUNGEN -->
+<section class="section" id="bewertungen">
+    <div class="section-header reveal">
+        <span class="section-label">Kundenstimmen</span>
+        <h2>Was unsere Kunden sagen</h2>
+        <p>Zufriedene Kunden sind unsere beste Empfehlung.</p>
+    </div>
+    <div class="reviews-grid">
+        <div class="review-card reveal">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">„Super pünktlich, freundliches Team und alles war heile angekommen. Der Umzug lief reibungslos – besser hätte es nicht sein können. Klare Empfehlung!"</p>
+            <div class="review-author">
+                <div class="review-avatar">M</div>
+                <div>
+                    <div class="review-name">Maria S.</div>
+                    <div class="review-meta">Privatumzug in Göppingen</div>
+                </div>
+            </div>
+        </div>
+        <div class="review-card reveal">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">„Herr Akman und sein Team haben unsere Büroräume an einem Wochenende komplett umgezogen. Am Montag konnten wir direkt weiterarbeiten. Top Service!"</p>
+            <div class="review-author">
+                <div class="review-avatar">T</div>
+                <div>
+                    <div class="review-name">Thomas K.</div>
+                    <div class="review-meta">Firmenumzug in Esslingen</div>
+                </div>
+            </div>
+        </div>
+        <div class="review-card reveal">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">„Die Entrümpelung meiner Wohnung nach einem Todesfall wurde sehr respektvoll und gründlich durchgeführt. Faire Preise und sehr einfühlsames Team."</p>
+            <div class="review-author">
+                <div class="review-avatar">S</div>
+                <div>
+                    <div class="review-name">Sandra B.</div>
+                    <div class="review-meta">Haushaltsauflösung in Uhingen</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- KONTAKT -->
+<section class="section contact" id="kontakt">
+    <div class="section-header reveal">
+        <span class="section-label">Kontakt</span>
+        <h2>Jetzt kostenlos anfragen</h2>
+        <p>Schreiben Sie uns oder rufen Sie direkt an – wir melden uns innerhalb von 24 Stunden mit Ihrem Angebot.</p>
+    </div>
+    <div class="contact-grid">
+        <div class="contact-info reveal">
+            <h3>So erreichen Sie uns</h3>
+            <p>Wir freuen uns auf Ihre Nachricht. Ob per Telefon, E-Mail oder über das Kontaktformular – wir sind für Sie da.</p>
+            
+            <div class="contact-detail">
+                <div class="contact-detail-icon">📞</div>
+                <div>
+                    <h4>Telefon</h4>
+                    <p><a href="tel:01794466983">0179 4466983</a></p>
+                </div>
+            </div>
+            <div class="contact-detail">
+                <div class="contact-detail-icon">✉️</div>
+                <div>
+                    <h4>E-Mail</h4>
+                    <p><a href="mailto:wuerttembergischeumzuege@gmail.com">wuerttembergischeumzuege@gmail.com</a></p>
+                </div>
+            </div>
+            <div class="contact-detail">
+                <div class="contact-detail-icon">📍</div>
+                <div>
+                    <h4>Adresse</h4>
+                    <p>Alte Holzhäuserstraße 9<br>73066 Uhingen</p>
+                </div>
+            </div>
+            <div class="contact-detail">
+                <div class="contact-detail-icon">👤</div>
+                <div>
+                    <h4>Inhaber</h4>
+                    <p>Yasar Akman</p>
+                </div>
+            </div>
+        </div>
+        <div class="contact-form reveal">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="name">Vor- und Nachname *</label>
+                    <input type="text" id="name" placeholder="Max Mustermann" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Telefonnummer</label>
+                    <input type="tel" id="phone" placeholder="0170 1234567">
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="email">E-Mail Adresse *</label>
+                <input type="email" id="email" placeholder="max@beispiel.de" required>
+            </div>
+            <div class="form-group">
+                <label for="service">Gewünschte Leistung</label>
+                <select id="service">
+                    <option value="">Bitte wählen...</option>
+                    <option value="privat">Privatumzug</option>
+                    <option value="firma">Firmenumzug</option>
+                    <option value="entruempelung">Entrümpelung / Haushaltsauflösung</option>
+                    <option value="sperrmuell">Sperrmüll & Entsorgung</option>
+                    <option value="sonstiges">Sonstiges</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="message">Ihre Nachricht *</label>
+                <textarea id="message" placeholder="Beschreiben Sie kurz Ihr Anliegen, z.B. Umzugsdatum, Wohnungsgröße, besondere Wünsche..." required></textarea>
+            </div>
+            <button type="button" class="btn btn-submit" onclick="submitForm()">
+                ✦ Kostenlos Anfrage senden
+            </button>
+            <p style="text-align:center; font-size:12.5px; color:var(--gray-400); margin-top:12px;">
+                Wir melden uns innerhalb von 24 Stunden bei Ihnen.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+    <div class="cta-banner-inner">
+        <h2>Bereit für Ihren stressfreien Umzug?</h2>
+        <p>Rufen Sie uns an oder senden Sie eine Anfrage – wir kümmern uns um den Rest.</p>
+        <a href="tel:01794466983" class="btn btn-primary">📞 Jetzt anrufen: 0179 4466983</a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <a href="#" class="nav-logo" style="margin-bottom:4px;">
+                <div class="nav-logo-icon">WÜ</div>
+                <span class="nav-logo-text" style="color:var(--white);">Württembergische Umzüge</span>
+            </a>
+            <p>Ihr zuverlässiger Partner für Umzüge und Entrümpelung in der Region Stuttgart und Baden-Württemberg.</p>
+        </div>
+        <div>
+            <h4>Leistungen</h4>
+            <ul>
+                <li><a href="#leistungen">Privatumzüge</a></li>
+                <li><a href="#leistungen">Firmenumzüge</a></li>
+                <li><a href="#leistungen">Entrümpelung</a></li>
+                <li><a href="#leistungen">Sperrmüll</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Unternehmen</h4>
+            <ul>
+                <li><a href="#ueber-uns">Über uns</a></li>
+                <li><a href="#bewertungen">Bewertungen</a></li>
+                <li><a href="#preise">Preise</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Folgen Sie uns</h4>
+            <div class="footer-social">
+                <a href="#" title="Instagram" aria-label="Instagram">📷</a>
+                <a href="#" title="Facebook" aria-label="Facebook">👍</a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2026 Württembergische Umzüge – Yasar Akman. Alle Rechte vorbehalten.</span>
+        <div>
+            <a href="#">Impressum</a> · <a href="#">Datenschutz</a>
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Nav scroll effect
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+        nav.classList.toggle('scrolled', window.scrollY > 20);
+    });
+
+    // Mobile menu
+    const mobileToggle = document.getElementById('mobileToggle');
+    let menuOpen = false;
+    mobileToggle.addEventListener('click', () => {
+        menuOpen = !menuOpen;
+        const links = document.querySelector('.nav-links');
+        if (menuOpen) {
+            links.style.display = 'flex';
+            links.style.flexDirection = 'column';
+            links.style.position = 'absolute';
+            links.style.top = '72px';
+            links.style.left = '0';
+            links.style.right = '0';
+            links.style.background = 'rgba(255,255,255,0.98)';
+            links.style.padding = '24px';
+            links.style.gap = '20px';
+            links.style.boxShadow = 'var(--shadow-lg)';
+        } else {
+            links.style.display = '';
+            links.style.flexDirection = '';
+            links.style.position = '';
+            links.style.top = '';
+            links.style.left = '';
+            links.style.right = '';
+            links.style.background = '';
+            links.style.padding = '';
+            links.style.gap = '';
+            links.style.boxShadow = '';
+        }
+    });
+
+    // Scroll reveal
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry, i) => {
+            if (entry.isIntersecting) {
+                setTimeout(() => entry.target.classList.add('visible'), i * 80);
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.15 });
+    reveals.forEach(el => observer.observe(el));
+
+    // Form submission
+    function submitForm() {
+        const name = document.getElementById('name').value;
+        const email = document.getElementById('email').value;
+        const message = document.getElementById('message').value;
+        
+        if (!name || !email || !message) {
+            alert('Bitte füllen Sie alle Pflichtfelder (*) aus.');
+            return;
+        }
+
+        const subject = encodeURIComponent('Neue Anfrage von ' + name);
+        const body = encodeURIComponent(
+            'Name: ' + name + '\n' +
+            'Telefon: ' + document.getElementById('phone').value + '\n' +
+            'E-Mail: ' + email + '\n' +
+            'Leistung: ' + document.getElementById('service').value + '\n\n' +
+            'Nachricht:\n' + message
+        );
+        
+        window.location.href = 'mailto:wuerttembergischeumzuege@gmail.com?subject=' + subject + '&body=' + body;
+    }
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                // Close mobile menu if open
+                if (menuOpen) mobileToggle.click();
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
